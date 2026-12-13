@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" fill="#23267a"/>
+  <rect x="14" y="14" width="172" height="272" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="135" font-family="Tahoma, Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle" direction="rtl">الأيام</text>
+  <rect x="70" y="155" width="60" height="3" fill="#ffffff"/>
+  <text x="100" y="200" font-family="Tahoma, Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" direction="rtl">طه حسين</text>
+</svg>
